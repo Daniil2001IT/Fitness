@@ -1,0 +1,17 @@
+
+@font-face {
+	font-family: 'Montserrat';
+	src: url('../fonts/Montserrat-VariableFont_wght.ttf');
+	font-weight: 100 900; 
+	font-style: normal;
+	font-display: swap;
+}
+
+
+@font-face {
+	font-family: 'Bebas Neue';
+	src: url('../fonts/BebasNeue-Regular.ttf');
+	font-weight: 100 900; 
+	font-style: normal;
+	font-display: swap;
+}

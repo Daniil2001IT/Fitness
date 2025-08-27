@@ -1,0 +1,151 @@
+
+.header__WhatsApp:hover {
+    background: #AAFF3F;
+
+}
+
+.discovery__button-two:hover {
+    background: #D5FBA6;
+
+}
+
+
+
+
+.answers__form img,
+[data-step="2"] label {
+    transition: box-shadow 0.4s ease;
+}
+
+
+[data-step="1"] label:hover .imgWrap__box,
+[data-step="2"] label:hover {
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.3),
+        /* Верх */
+        5px 0 15px rgba(0, 0, 0, 0.3),
+        /* Право */
+        0 -5px 15px rgba(0, 0, 0, 0.3);
+    /* Низ */
+
+}
+
+[data-step="1"] label:hover [imgwrap="square"] {
+    box-shadow: 0 12px 15px -10px rgba(20, 20, 20, 0.3);
+}
+
+
+[data-step="1"] label:has(input:checked) [class="imgWrap__box"] {
+    border: 2px #AAFF3F solid;
+}
+
+[data-step="2"] label:has(input:checked) {
+    border: 2px #AAFF3F solid;
+}
+
+
+[data-step="3"] input[type="text"]:focus {
+    border: 2px solid #AAFF3F;
+    outline: none;
+}
+
+
+label:has(input:checked) [imgWrap="square"] {
+    background: #AAFF3F;
+}
+
+
+.ppBox:has(input:checked) .answers__span-wrap:last-child::before {
+    background: #AAFF3F;
+    transition: .2s;
+
+
+}
+
+
+
+
+.blookAns__fore-bonus:hover {
+    background: #D5FBA6;
+    transition: .3s;
+}
+
+
+
+
+/* -------------------------------------------- */
+a.answers__span-wrap:last-child:hover::before {
+    width: 4em;
+    transition: .3s;
+}
+
+.answers__span-wrap:last-child {
+    position: relative;
+}
+
+
+.answers__span-wrap:last-child::before {
+    width: 100%;
+    height: 100%;
+    content: "";
+    display: block;
+    top: 0;
+    right: 0;
+    position: absolute;
+    z-index: 0;
+    transition: .3s;
+    background: #C7FC86;
+
+}
+
+
+
+
+.arrow__right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+
+
+.arrowBx {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 3px;
+    width: 3px;
+    height: 2px;
+    transform: translate(.75em, 0px);
+    transition: .3s;
+}
+
+.arrowBx:before,
+.arrowBx:after {
+    content: '';
+    position: absolute;
+    display: block;
+    transition: .3s;
+}
+
+.arrowBx:before {
+    width: 1em;
+    height: 1em;
+    border-top: 1px black solid;
+    border-right: 1px black solid;
+    transform: translate(-50%, 0%) rotate(45deg);
+}
+
+.arrowBx:after {
+    right: 0;
+    top: 0;
+    height: 1px;
+    width: 3em;
+    background: black;
+}
+
+/*a.answers__span-wrap:last-child:hover .arrowBx:after {
+    width: 0em;
+}*/

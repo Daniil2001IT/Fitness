@@ -1,0 +1,158 @@
+
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-Light.eot');
+    src: url('Jost-Light.eot?#iefix') format('embedded-opentype'),
+        url('Jost-Light.woff2') format('woff2'),
+        url('Jost-Light.woff') format('woff'),
+        url('Jost-Light.ttf') format('truetype'),
+        url('Jost-Light.svg#Jost-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-Italic.eot');
+    src: url('Jost-Italic.eot?#iefix') format('embedded-opentype'),
+        url('Jost-Italic.woff2') format('woff2'),
+        url('Jost-Italic.woff') format('woff'),
+        url('Jost-Italic.ttf') format('truetype'),
+        url('Jost-Italic.svg#Jost-Italic') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-SemiBold.eot');
+    src: url('Jost-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('Jost-SemiBold.woff2') format('woff2'),
+        url('Jost-SemiBold.woff') format('woff'),
+        url('Jost-SemiBold.ttf') format('truetype'),
+        url('Jost-SemiBold.svg#Jost-SemiBold') format('svg');
+    font-weight: 600;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-Regular.eot');
+    src: url('Jost-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Jost-Regular.woff2') format('woff2'),
+        url('Jost-Regular.woff') format('woff'),
+        url('Jost-Regular.ttf') format('truetype'),
+        url('Jost-Regular.svg#Jost-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-ExtraLightItalic.eot');
+    src: url('Jost-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Jost-ExtraLightItalic.woff2') format('woff2'),
+        url('Jost-ExtraLightItalic.woff') format('woff'),
+        url('Jost-ExtraLightItalic.ttf') format('truetype'),
+        url('Jost-ExtraLightItalic.svg#Jost-ExtraLightItalic') format('svg');
+    font-weight: 200;
+    font-style: italic;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-MediumItalic.eot');
+    src: url('Jost-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('Jost-MediumItalic.woff2') format('woff2'),
+        url('Jost-MediumItalic.woff') format('woff'),
+        url('Jost-MediumItalic.ttf') format('truetype'),
+        url('Jost-MediumItalic.svg#Jost-MediumItalic') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-Medium.eot');
+    src: url('Jost-Medium.eot?#iefix') format('embedded-opentype'),
+        url('Jost-Medium.woff2') format('woff2'),
+        url('Jost-Medium.woff') format('woff'),
+        url('Jost-Medium.ttf') format('truetype'),
+        url('Jost-Medium.svg#Jost-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-LightItalic.eot');
+    src: url('Jost-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('Jost-LightItalic.woff2') format('woff2'),
+        url('Jost-LightItalic.woff') format('woff'),
+        url('Jost-LightItalic.ttf') format('truetype'),
+        url('Jost-LightItalic.svg#Jost-LightItalic') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-Black.eot');
+    src: url('Jost-Black.eot?#iefix') format('embedded-opentype'),
+        url('Jost-Black.woff2') format('woff2'),
+        url('Jost-Black.woff') format('woff'),
+        url('Jost-Black.ttf') format('truetype'),
+        url('Jost-Black.svg#Jost-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-Thin.eot');
+    src: url('Jost-Thin.eot?#iefix') format('embedded-opentype'),
+        url('Jost-Thin.woff2') format('woff2'),
+        url('Jost-Thin.woff') format('woff'),
+        url('Jost-Thin.ttf') format('truetype'),
+        url('Jost-Thin.svg#Jost-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-ThinItalic.eot');
+    src: url('Jost-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('Jost-ThinItalic.woff2') format('woff2'),
+        url('Jost-ThinItalic.woff') format('woff'),
+        url('Jost-ThinItalic.ttf') format('truetype'),
+        url('Jost-ThinItalic.svg#Jost-ThinItalic') format('svg');
+    font-weight: 100;
+    font-style: italic;
+    font-display: block;
+}
+
+@font-face {
+    font-family: 'Jost';
+    src: url('Jost-SemiBoldItalic.eot');
+    src: url('Jost-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('Jost-SemiBoldItalic.woff2') format('woff2'),
+        url('Jost-SemiBoldItalic.woff') format('woff'),
+        url('Jost-SemiBoldItalic.ttf') format('truetype'),
+        url('Jost-SemiBoldItalic.svg#Jost-SemiBoldItalic') format('svg');
+    font-weight: 600;
+    font-style: italic;
+    font-display: block;
+}
+

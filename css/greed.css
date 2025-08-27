@@ -1,0 +1,19 @@
+
+/*label.greed {
+    display: block;
+    position: fixed;
+    z-index: 999999999;
+    top: 2em;
+    left: 2em;
+    background: teal;
+    padding: 1em;
+}
+
+body:has([name="greed"]:checked) div {
+    outline: 1px teal solid;
+}
+
+body:has([name="greed"]:checked) a {
+    outline: 1px purple solid;
+    background-color: #88008808;
+}*/

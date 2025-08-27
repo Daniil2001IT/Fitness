@@ -1,0 +1,129 @@
+
+:root {
+	/*Элементы сетки*/
+	--gap: 0em;				/*Отступ между элементами*/
+	--row: 1;				/*Количество элементов в строке*/
+	--justify: flex-start;	/*Ориентация по горизонтали*/
+	--align: baseline;		/*Ориентация по вертикали*/
+	--direction: row;		/*Направление контейнера*/
+	--span: 1;				/*Ширина элемента в ячейках*/
+	
+	/*Медиа файлы*/
+	--aspect: 2;			/*Отношение сторон*/
+	--fit: cover;			/*Покрытие контейнера*/
+	--pos: center;			/*Позиционирование в контейнере*/
+	
+	/*Кнопки*/
+	--hrwig: auto;			/*Ширина кнопки*/
+	
+	/*Контейнеры*/
+	--inden: 1.5em;			/*отступ контейнера*/
+	--content: 1600px;		/*Базовый контейнер*/
+	--content_min: 1400px;	/*Малый контейнер*/
+	--content_max: 1800px;	/*Большой контейнер*/
+}
+
+body, html {
+	padding: 0em;
+	margin: 0em;
+	font-size: 16px;
+}
+
+a[class] {text-decoration: none;}
+[imgWrap]>*, [button]>a {transition: all 0.3s ease;}
+
+[container] {
+	width: calc(100vw - (var(--inden) * 2));
+	margin: 0 auto;
+	box-sizing: border-box;
+}
+
+[container]			{max-width: var(--content);}
+[container*="Min"] 	{max-width: var(--content_min);}
+[container*="Max"] 	{max-width: var(--content_max);}
+
+[flexTail] {
+	position: relative;
+	display: flex;
+	gap: var(--gap);
+	flex-wrap: wrap;
+	justify-content: var(--justify);
+	align-items: var(--align);
+	flex-direction: var(--direction);
+}
+
+[flexTail*="cross"]		{--justify:center;--align:center;}	/* все по центру */
+[flexTail*="top"]		{--align:flex-start;}				/* вертикаль верх */
+[flexTail*="bottom"]	{--align:flex-end;}					/* вертикаль низ */
+[flexTail*="centerV"]	{--align:center;}					/* вертикаль центр */
+[flexTail*="left"]		{--justify:flex-start;}				/* горизонталь лево */
+[flexTail*="right"]		{--justify:flex-end;}				/* горизонталь право */
+[flexTail*="centerH"]	{--justify:center;}					/* горизонталь центр */
+
+[flexTail*="stretch"] 	{--align:stretch;}					/* Выравнивание элементов по высоте */
+
+[flexTail]>* {width: calc(((100% - ((var(--row) - 1) * var(--gap))) / var(--row)) * (var(--span)) + ((var(--span) - 1) * var(--gap)));}
+[flexTail*="innerWidth"]>* {width: auto;}
+
+[imgWrap] {
+    position: relative;
+	aspect-ratio: var(--aspect);
+    width: 100%;
+	display: block;
+    box-sizing: border-box;
+}
+
+[imgWrap]>img, [imgWrap]>video, [imgWrap]>iframe, [imgWrap]>picture, [imgWrap]>svg {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	object-fit: var(--fit);
+	object-position: var(--pos);
+	
+}
+
+[imgWrap*="align"]		{--align: flex-start; }	
+[imgWrap*="square"]		{--aspect: 1;}					/* 1:1 Квадрат */
+[imgWrap*="portrait"]	{--aspect: calc(9 / 16);}		/* 9:16 Вертикальный */
+[imgWrap*="wide"]		{--aspect: calc(21 / 9);}		/* 21:9 Широкоэкранный */
+[imgWrap*="vertical"]	{--aspect: calc(3 / 4);}		/* 3:4 Вертикальный */
+[imgWrap*="golden"]		{--aspect: calc(8 / 5);}		/* 8:5 Золотое сечение */
+[imgWrap*="ultrawide"]	{--aspect: calc(3 / 1);}		/* 3:1 Сверхширокий */
+[imgWrap*="a4"]			{--aspect: calc(210 / 297);}	/* A4 (210×297 мм) */
+[imgWrap*="a4land"]		{--aspect: calc(297 / 210);}	/* A4 Альбомный */
+[imgWrap*="instagram"]	{--aspect: calc(4 / 5);}		/* 4:5 Instagram Portrait */
+[imgWrap*="story"]		{--aspect: calc(9 / 16);}		/* 9:16 Stories */
+[imgWrap*="cinema"]		{--aspect: calc(2.39 / 1);}		/* 2.39:1 Кинематографический */
+
+[imgWrap*="bgFill"] {									/* Использовать как фон */
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	z-index: -1;
+}
+
+[imgWrap*="cover"]				{--fit: cover;}			/* замостить обертку */
+[imgWrap*="contain"]			{--fit: contain;}		/* уместить в обертку */
+
+[imgWrap*="grayscale"]>* 		{filter: grayscale(1);} /* Эффект ч/б */
+[imgWrap*="grayscale"]:hover>* 	{filter: grayscale(0);}
+
+[imgWrap*="zoom"] 				{overflow:hidden;}		/* Зум при наведении */
+[imgWrap*="zoom"]>* 			{transform:scale(1);}
+[imgWrap*="zoom"]:hover>* 		{transform: scale(1.05);}
+
+[button] {
+    display: inline-block;
+    width: var(--hrwig);
+}
+
+[button]>a {
+    padding: 1em 2em;
+    width: var(--hrwig);
+    display: inline-block;
+    text-decoration: none;
+	text-align: center;
+	box-sizing: border-box;
+}
